@@ -40,6 +40,11 @@ export default function Home() {
                 <span className="text-sky-700">that book jobs</span>
               </h1>
 
+              {/* ✅ ADDED LINE (only change) */}
+              <p className="mt-3 text-sm font-semibold text-sky-700">
+                Portfolio demo — I build booking websites like this for local service businesses.
+              </p>
+
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-zinc-600">
                 {DEMO.subtagline}
               </p>
